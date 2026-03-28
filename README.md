@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I am network software engineer, specializing on network protocols(all levels) and technologies(VPN, proxy, custom protocols)
+
+Also i am into distributed systems 
+
+Currently working on own DBMS and VPN protocol
+
 <!--
 **warmBy274/warmBy274** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
